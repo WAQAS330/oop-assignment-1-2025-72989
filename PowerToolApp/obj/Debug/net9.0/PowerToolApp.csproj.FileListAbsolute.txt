@@ -1,0 +1,14 @@
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\bin\Debug\net9.0\PowerToolApp.exe
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\bin\Debug\net9.0\PowerToolApp.deps.json
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\bin\Debug\net9.0\PowerToolApp.runtimeconfig.json
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\bin\Debug\net9.0\PowerToolApp.dll
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\bin\Debug\net9.0\PowerToolApp.pdb
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\obj\Debug\net9.0\PowerToolApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\obj\Debug\net9.0\PowerToolApp.AssemblyInfoInputs.cache
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\obj\Debug\net9.0\PowerToolApp.AssemblyInfo.cs
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\obj\Debug\net9.0\PowerToolApp.csproj.CoreCompileInputs.cache
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\obj\Debug\net9.0\PowerToolApp.dll
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\obj\Debug\net9.0\refint\PowerToolApp.dll
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\obj\Debug\net9.0\PowerToolApp.pdb
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\obj\Debug\net9.0\PowerToolApp.genruntimeconfig.cache
+D:\Freelance 2025\OOP\Waqas\oop-assignment-1-2025-72989\PowerToolApp\obj\Debug\net9.0\ref\PowerToolApp.dll
